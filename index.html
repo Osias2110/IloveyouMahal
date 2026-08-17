@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>For My Mahal — James Leray</title>
+<meta name="description" content="A little love letter and a wall of memories, for James.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Parisienne&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="progress-bar" id="progress-bar" aria-hidden="true"></div>
+
+<!-- ============ INTRO / LETTER OVERLAY ============ -->
+<div class="intro-overlay" id="introOverlay">
+
+  <div class="stage stage--envelope" id="envelopeStage">
+    <p class="eyebrow">a little something</p>
+    <h1 class="script-title">for my Mahal</h1>
+    <p class="intro-name">James Leray</p>
+
+    <button class="envelope" id="envelopeButton" aria-label="Open the letter">
+      <svg viewBox="0 0 120 84" class="envelope__svg" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <rect x="2" y="2" width="116" height="80" rx="10" class="env-body" stroke-width="2.5"/>
+        <path d="M4 8 L60 50 L116 8" class="env-flap" stroke-width="2.5" fill="none"/>
+        <circle cx="60" cy="42" r="6" class="env-seal"/>
+      </svg>
+      <span class="tap-hint">tap to open</span>
+    </button>
+  </div>
+
+  <div class="stage stage--letter" id="letterStage">
+    <div class="letter-card">
+      <p class="letter-kicker">July 18, 2026 · 11:27 PM</p>
+      <div class="letter-scroll" id="letterScroll">
+
+        <p class="letter-para">My Mahal,</p>
+
+        <p class="letter-para">I made this little website for us. It's not perfect, and honestly, hindi rin siya tapos — parang tayo rin, laging may susunod na chapter na darating. But one thing I'm sure of, every part of this page is filled with real laughter, real kilig, real moments na tayo lang ang nakakaalam.</p>
+
+        <p class="letter-para">So whenever you miss me po, or you just want to feel again what it was like nung nagsisimula pa lang tayo — come here. Open it, scroll slowly, look at our photos, read the words I saved for you. You never have to ask if it's okay to look back. This will always be open for you — forever, wherever you are, whatever time it is, kahit anong araw.</p>
+
+        <p class="letter-para">Because to me, you're not just someone I get to spend my days with — ikaw yung dahilan kung bakit gusto kong tandaan lahat, kahit yung pinakamaliit na detalye. You taught me na pwede palang magmahal nang buo, walang kalahati, walang kundisyon.</p>
+
+        <p class="letter-para">So before you press "continue" — take a breath first. Remember where we started. And whatever happens, kahit gaano man kalayo o kalapit tayo sa isa't isa, this place will always be here for you, just like my heart. It will always be your home to come back to.</p>
+
+        <p class="letter-signoff">Yours, today and on every ordinary day after,<br><span class="script-signature">Forever yours, Jaja</span></p>
+
+        <div class="scroll-spacer" aria-hidden="true"></div>
+      </div>
+
+      <div class="letter-footer">
+        <p class="scroll-cue" id="scrollCue">keep scrolling, mahal ↓</p>
+        <button class="continue-btn" id="continueBtn" disabled>Continue</button>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<!-- ============ MAIN SITE ============ -->
+<main id="mainSite" aria-hidden="true">
+
+  <nav class="site-nav">
+    <span class="site-nav__mark">For James Leray</span>
+    <span class="site-nav__date">since 07 · 18 · 2026</span>
+  </nav>
+
+  <header class="hero">
+    <p class="eyebrow">The Story</p>
+    <h1 class="hero-title">
+      <span class="script-title hero-title__script">of</span>
+      Jim & Jaja
+    </h1>
+    <p class="hero-sub">Every day, counted, since 11:27 PM on July 18, 2026.</p>
+
+    <div class="counter" id="counter" aria-live="polite">
+      <div class="counter__unit">
+        <span class="counter__num" id="numDays">0</span>
+        <span class="counter__label">days</span>
+      </div>
+      <div class="counter__unit">
+        <span class="counter__num" id="numHours">00</span>
+        <span class="counter__label">hours</span>
+      </div>
+      <div class="counter__unit">
+        <span class="counter__num" id="numMinutes">00</span>
+        <span class="counter__label">minutes</span>
+      </div>
+      <div class="counter__unit">
+        <span class="counter__num" id="numSeconds">00</span>
+        <span class="counter__label">seconds</span>
+      </div>
+    </div>
+    <p class="counter-caption" id="counterCaption">of loving you, and counting.</p>
+
+    <div class="scroll-down" aria-hidden="true">
+      <span></span>
+      <p>scroll for our moments</p>
+    </div>
+  </header>
+
+  <section class="timeline" id="timeline">
+    <p class="eyebrow timeline-eyebrow">our little moments</p>
+    <h2 class="section-title">A wall of everything I don't want to forget</h2>
+
+    <div class="thread-wrap" aria-hidden="true">
+      <svg class="thread-svg" id="threadSvg" viewBox="0 0 4 1000" preserveAspectRatio="none">
+        <path id="threadPath" d="M2,0 L2,1000" />
+      </svg>
+    </div>
+
+    <div class="moments" id="momentsList">
+      <!-- Moment cards injected by script.js -->
+    </div>
+  </section>
+
+  <section class="closing">
+    <p class="eyebrow">I will love you forever</p>
+    <h2 class="script-title closing-script">to many more ordinary days</h2>
+    <p class="closing-text">
+      This page will keep growing the way we do. New photos, new little moments,
+      new reasons. Until then — thank you for opening the envelope. Whenever you miss me, busy ako or malayo tayo sa isa't isa, just come back here.
+      Open this website lang, Mahal. Isipin mo lang kinakausap kita dito sa website na 'to hihi
+      </p>
+    <p class="closing-signature">I love you so much, James<br><span class="script-signature">— always, your Jaja</span></p>
+  </section>
+
+  <section class="pocket-section">
+    <p class="eyebrow">little pockets of love</p>
+    <h2 class="section-title">Three tiny treasures just for you</h2>
+
+    <div class="pocket-row">
+      <button class="pocket-card" data-pocket="maze" type="button">
+        <span class="pocket-card__icon">❤︎⁠</span>
+        <span class="pocket-card__title">The beginning of us</span>
+        <span class="pocket-card__text">Guide the subject to the finish line.</span>
+      </button>
+
+      <button class="pocket-card" data-pocket="catch" type="button">
+        <span class="pocket-card__icon">❤︎⁠</span>
+        <span class="pocket-card__title">Catch my Love</span>
+        <span class="pocket-card__text">Catch ten hearts and win a sweet note.</span>
+      </button>
+
+      <button class="pocket-card" data-pocket="math" type="button">
+        <span class="pocket-card__icon">❤︎⁠</span>
+        <span class="pocket-card__title">You're like a Math</span>
+        <span class="pocket-card__text">Solve the final round and find the secret.</span>
+      </button>
+    </div>
+  </section>
+
+  <section class="video-cta-section">
+    <button class="video-cta" id="videoCtaButton" type="button">I love you, click here</button>
+  </section>
+
+  <footer class="site-footer">
+    <p>made with love · since 07.18.2026</p>
+  </footer>
+
+  <button class="reopen-heart" id="reopenHeart" aria-label="Open the envelope again" type="button">
+    <span aria-hidden="true">❤︎</span>
+  </button>
+
+</main>
+
+<!-- ============ VIDEO OVERLAY ============ -->
+<div class="video-overlay" id="videoOverlay" hidden>
+  <div class="video-panel">
+    <button class="video-back" id="videoBack" type="button">← Back</button>
+    <div class="video-holder">
+      <video id="videoPlayer" controls playsinline>
+        <source src="video.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+      </video>
+    </div>
+  </div>
+</div>
+
+<!-- ============ POCKET OVERLAY ============ -->
+<div class="pocket-overlay" id="pocketOverlay" hidden>
+  <div class="pocket-panel">
+    <button class="pocket-back" id="pocketBack" type="button">← Back</button>
+    <div class="pocket-content" id="pocketContent"></div>
+  </div>
+</div>
+
+<!-- ============ LIGHTBOX ============ -->
+<div class="lightbox" id="lightbox" hidden>
+  <button class="lightbox__close" id="lightboxClose" aria-label="Close photo">← Back</button>
+  <button class="lightbox__nav lightbox__prev" id="lightboxPrev" aria-label="Previous photo">‹</button>
+  <button class="lightbox__nav lightbox__next" id="lightboxNext" aria-label="Next photo">›</button>
+  <div class="lightbox__stage">
+    <img class="lightbox__img" id="lightboxImg" src="" alt="">
+    <p class="lightbox__caption" id="lightboxCaption"></p>
+    <p class="lightbox__count" id="lightboxCount"></p>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
+
+<!-- Gallery modal (pop-up container for each gallery) -->
+<div class="gallery-modal" id="galleryModal" hidden>
+  <div class="gallery-modal__panel">
+    <button class="gallery-modal__close" id="galleryModalClose" aria-label="Close gallery">← Back</button>
+    <div class="gallery-modal__grid" id="galleryModalGrid" role="list"></div>
+  </div>
+</div>
